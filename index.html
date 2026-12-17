@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yehui Li | The University of Hong Kong</title>
-<meta name="description" content="Yehui Li is a postdoctoral fellow at HKU working on edge intelligence in smart grids, distributed optimization for energy systems and power system carbon metering.">
+<meta name="description" content="Yehui Li is a Postdoctoral Fellow at HKU working on edge intelligence in smart grids, distributed optimization for energy systems and power system carbon metering.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23076b66'/%3E%3Cpath d='M2 16h7l3-10 6 20 5-10h7' stroke='white' fill='none' stroke-width='2'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yehui Li", "jobTitle": "Postdoctoral Fellow", "affiliation": {"@type": "CollegeOrUniversity", "name": "The University of Hong Kong"}, "sameAs": ["https://scholar.google.com/citations?user=m42HSbYAAAAJ&hl=en", "https://www.researchgate.net/profile/Yehui-Li-7", "https://github.com/SimonLi2000"], "knowsAbout": ["Edge intelligence in smart grids", "Distributed optimization for energy systems", "Power system carbon metering"]}</script>
@@ -54,20 +54,18 @@ p{margin:0 0 14px}
 time{color:var(--green);font-size:14px;font-weight:600;padding-top:2px}
 section+section{margin-top:46px}
 h3{font-size:18px;font-weight:600;color:var(--ink);margin:0 0 6px;line-height:1.45}
-article{padding:18px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--muted)}
-article h3 a{color:var(--ink)}
-article svg{color:var(--green);width:16px;height:16px;vertical-align:baseline}
-article p{margin:0 0 3px}
-article strong{color:var(--ink)}
-article i{color:var(--green)}
+.legend{font-size:15px;color:var(--muted);margin-bottom:0}
+.entries{list-style:none;counter-reset:entry;margin:0;padding:0}
+.entries li{position:relative;counter-increment:entry;padding:18px 0 18px 39px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--muted)}
+.entries li::before{content:counter(entry,decimal-leading-zero);font-weight:600;color:var(--green);position:absolute;left:0;top:19px;font-variant-numeric:tabular-nums}
+.entries h3 a{color:var(--ink)}
+.entries svg{color:var(--green);width:16px;height:16px;vertical-align:baseline}
+.entries p{margin:0 0 3px}
+.entries strong{color:var(--ink)}
+.entries i{color:var(--green)}
 small{color:#875219;margin-left:6px;font-weight:600;font-size:13px}
 .source{display:inline-block;margin-left:6px;text-decoration:underline;text-underline-offset:3px;font-size:13px}
-.tabs:not([hidden]){display:flex;flex-wrap:wrap;gap:5px;margin-bottom:3px}
-button,summary{font:inherit;cursor:pointer;color:var(--green);font-weight:600}
-button{font-size:14px;border:0;padding:6px 13px;border-radius:5px;background:white}
-button:hover{background:#e6f3f1}
-button[aria-pressed=true]{background:var(--green);color:white}
-summary{font-size:16px;padding:17px 0}
+summary{font:inherit;cursor:pointer;color:var(--green);font-weight:600;font-size:16px;padding:5px 0 13px}
 .position{grid-template-columns:180px 1fr;margin:20px 0}
 .position h3{margin:0}
 #experience .event{grid-template-columns:62px 1fr}
@@ -82,10 +80,10 @@ aside img{width:116px;height:116px}.identity h2{margin:0 0 5px}
 .links{grid-column:1/-1;display:flex;gap:8px 20px;flex-wrap:wrap;max-width:none;padding:0;margin:0;border:0}
 .links a{gap:7px;padding:0}.links svg{width:17px}
 }
-@media(max-width:680px){
+@media(max-width:760px){
 :root{scroll-padding-top:122px}.wrap{width:90%}.bar{height:auto;flex-wrap:wrap;gap:0;padding-top:12px}
 nav{order:3;width:100%;justify-content:space-between;gap:0;height:48px}
-nav a{font-size:clamp(12px,3.5vw,15px)}.brand{font-size:22px}.brand svg{width:28px}
+nav a{font-size:clamp(11px,3.35vw,15px)}.brand{font-size:22px}.brand svg{width:28px}
 body{font-size:16px}.layout{padding-top:24px}.cv{font-size:14px}
 aside{gap:17px 14px;font-size:14px}aside img{width:clamp(80px,25vw,112px);height:auto}
 .identity h2{font-size:25px}.identity p:first-of-type{font-size:15px}
@@ -93,7 +91,7 @@ aside{gap:17px 14px;font-size:14px}aside img{width:clamp(80px,25vw,112px);height
 h1{font-size:33px;margin-bottom:16px}h2{font-size:25px;gap:10px;margin-top:30px}
 .event{grid-template-columns:73px 1fr;font-size:15px}time{font-size:13px}
 .position{display:block}.position h3{margin-top:5px}
-button{padding:6px 9px;font-size:13px}article h3{font-size:17px}
+.entries h3{font-size:17px}.entries li{padding-left:29px}
 #experience .event{grid-template-columns:46px 1fr}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
@@ -102,8 +100,8 @@ button{padding:6px 9px;font-size:13px}article h3{font-size:17px}
 <body id="top">
 <header><div class="wrap bar">
 <a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12h5l3-8 5 16 4-8h5"/><circle cx="9" cy="4" r="1.65" fill="white"/><circle cx="14" cy="20" r="1.65" fill="white"/></svg> Yehui Li</a>
-<nav aria-label="Main"><a href="#about" aria-current="location">About</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#service">Service</a></nav>
-<a class="cv" download="Yehui-Li-CV.pdf" aria-label="Download CV as PDF" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIgL0Y0IDExIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQmFzZUZvbnQgL1RpbWVzLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAobWFpbHRvOnllaHVpbGlAaGt1LmhrKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDQzIDY3NS40MSAxMTAuOTUgNjg3LjQxIF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago2IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3NjaG9sYXIuZ29vZ2xlLmNvbS9jaXRhdGlvbnM/dXNlcj1tNDJIU2JZQUFBQUomaGw9ZW4pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMTMwLjQxIDY3NS40MSAxOTkuMzMgNjg3LjQxIF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago3IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3d3dy5yZXNlYXJjaGdhdGUubmV0L3Byb2ZpbGUvWWVodWktTGktNykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAyMTguNzkgNjc1LjQxIDI4My4yNiA2ODcuNDEgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9TaW1vbkxpMjAwMCkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAzMDIuNzIgNjc1LjQxIDMzMy44NCA2ODcuNDEgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0Fubm90cyBbIDUgMCBSIDYgMCBSIDcgMCBSIDggMCBSIF0gL0NvbnRlbnRzIDM2IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDM1IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAKICAvVHJhbnMgPDwKCj4+IC9UeXBlIC9QYWdlCj4+CmVuZG9iagoxMCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjEwMzgvczQxNDY3LTAyNi03ODMxOS13KQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDczNC42Mzc1IDUwNy44MjQ0IDc0OC4wNzA1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoxMSAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1PYmxpcXVlIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GNCAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjEyIDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2RvaS5vcmcvMTAuMTAzOC9zNDE0NjctMDI0LTUzMzUyLTkpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgNjg0LjMzMzUgNDIzLjY0MDkgNjk3Ljc2NjUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjEzIDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2RvaS5vcmcvMTAuMTEwOS90c2cuMjAyNi4zNzU4MTE5KQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDYzNC4wMjk1IDQ3MC4xODE3IDY0Ny40NjI1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoxNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjExMDkvdHB3cmQuMjAyNi4zNzMzODk3KQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDU4My43MjU1IDUwMy44NzUzIDU5Ny4xNTg1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoxNSAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjExMDkvdHNnLjIwMjUuMzYwODU4MikKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSA1MzMuNDIxNSA1MzkuODExMSA1NDYuODU0NSBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTYgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZG9pLm9yZy8xMC4xMTA5L3RzZy4yMDI1LjM1OTg0MzgpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgNDgzLjExNzUgNTI4LjAxNDMgNDk2LjU1MDUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjE3IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2RvaS5vcmcvMTAuMTEwOS90c2cuMjAyNS4zNTc0NzIxKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDQzMi44MTM1IDQ3My4wMDk3IDQ0Ni4yNDY1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoxOCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjExMDkvdHNnLjIwMjQuMzQ4MjM2MykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSAzODIuNTA5NSA0MzcuMDYzOCAzOTUuOTQyNSBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTkgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZG9pLm9yZy8xMC4xMTA5L3RpbS4yMDIxLjMxMzA5MjYpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgMzMyLjIwNTUgNDk4LjI2OTggMzQ1LjYzODUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjIwIDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2RvaS5vcmcvMTAuMTEwOS90c2cuMjAyNi4zNzUwNjczKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDI4MS45MDE1IDUxNi43NjI5IDI5NS4zMzQ1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoyMSAwIG9iago8PAovQW5ub3RzIFsgMTAgMCBSIDEyIDAgUiAxMyAwIFIgMTQgMCBSIDE1IDAgUiAxNiAwIFIgMTcgMCBSIDE4IDAgUiAxOSAwIFIgMjAgMCBSIF0gL0NvbnRlbnRzIDM3IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDM1IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAKICAvVHJhbnMgPDwKCj4+IC9UeXBlIC9QYWdlCj4+CmVuZG9iagoyMiAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjExMDkvdHNnLjIwMjYuMzY5OTQ2NikKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSA3MzQuNjM3NSA0NzMuNTQ1IDc0OC4wNzA1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoyMyAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9kb2kub3JnLzEwLjExMDkvdHNnLjIwMjYuMzc1MDU1OCkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSA2ODQuMzMzNSA0NTYuMTkzMiA2OTcuNzY2NSBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMjQgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZG9pLm9yZy8xMC4xMTA5L3RzZy4yMDI1LjM1NDI1NDQpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgNjM0LjAyOTUgNTI4LjUzOTUgNjQ3LjQ2MjUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjI1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2RvaS5vcmcvMTAuMTEwOS9wZXNnbTUyMDA5LjIwMjUuMTEyMjU2NDUpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgNTU0LjcyNTUgNDQ1LjUxNzUgNTY4LjE1ODUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjI2IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3NjaG9sYXIuZ29vZ2xlLmNvbS9zY2hvbGFyP3E9TGlnaHR3ZWlnaHQlMjBFbmVyZ3klMjBNYW5hZ2VtZW50JTIwU3RyYXRlZ3klMjBmb3IlMjBDbG91ZC1FZGdlJTIwQ29sbGFib3JhdGl2ZSUyMFZpcnR1YWwlMjBQb3dlciUyMFBsYW50cykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSA0NzUuNDIxNSA1MDkuNDkwOSA0ODguODU0NSBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMjcgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vc2Nob2xhci5nb29nbGUuY29tL3NjaG9sYXI/cT1EaXN0cmlidXRlZCUyMENhcmJvbiUyME1ldGVyJTIwU3lzdGVtJTIwQmFzZWQlMjBvbiUyMEl0ZXJhdGl2ZSUyMENhbGN1bGF0aW9uJTIwb2YlMjBDYXJib24lMjBFbWlzc2lvbiUyMEZsb3clMjAlMjhJSSUyOSUzQSUyMFN5c3RlbSUyMERlc2lnbiUyMGFuZCUyMFZhbGlkYXRpb24pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgNDI1LjExNzUgNTUzLjI3NDQgNDM4LjU1MDUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjI4IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3NjaG9sYXIuZ29vZ2xlLmNvbS9zY2hvbGFyP3E9RGlzdHJpYnV0ZWQlMjBDYXJib24lMjBNZXRlciUyMFN5c3RlbSUyMEJhc2VkJTIwb24lMjBJdGVyYXRpdmUlMjBDYWxjdWxhdGlvbiUyMG9mJTIwQ2FyYm9uJTIwRW1pc3Npb24lMjBGbG93JTIwJTI4SUklMjklM0ElMjBTeXN0ZW0lMjBEZXNpZ24lMjBhbmQlMjBWYWxpZGF0aW9uKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDY1IDQxMS42ODQ1IDE3MC41MTQ3IDQyNS4xMTc1IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoyOSAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9zY2hvbGFyLmdvb2dsZS5jb20vc2Nob2xhcj9xPURpc3RyaWJ1dGVkJTIwQ2FyYm9uJTIwTWV0ZXIlMjBTeXN0ZW0lMjBCYXNlZCUyMG9uJTIwSXRlcmF0aXZlJTIwQ2FsY3VsYXRpb24lMjBvZiUyMENhcmJvbiUyMEVtaXNzaW9uJTIwRmxvdyUyMCUyOEklMjklM0ElMjBUaGVvcmV0aWNhbCUyME1ldGhvZCUyMGFuZCUyMEFuYWx5dGljcykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA2NSAzNjEuMzgwNSA1MTEuNzMzMSAzNzQuODEzNSBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMzAgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vc2Nob2xhci5nb29nbGUuY29tL3NjaG9sYXI/cT1EaXN0cmlidXRlZCUyMENhcmJvbiUyME1ldGVyJTIwU3lzdGVtJTIwQmFzZWQlMjBvbiUyMEl0ZXJhdGl2ZSUyMENhbGN1bGF0aW9uJTIwb2YlMjBDYXJib24lMjBFbWlzc2lvbiUyMEZsb3clMjAlMjhJJTI5JTNBJTIwVGhlb3JldGljYWwlMjBNZXRob2QlMjBhbmQlMjBBbmFseXRpY3MpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgMzQ3Ljk0NzUgMjI2LjA3NDggMzYxLjM4MDUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjMxIDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3NjaG9sYXIuZ29vZ2xlLmNvbS9zY2hvbGFyP3E9TWV0YWwlMjBQYXJ0aWNsZSUyME1hdGVyaWFsJTIwSWRlbnRpZmljYXRpb24lMjBhbmQlMjBTaXplJTIwRXN0aW1hdGlvbiUyMEJhc2VkJTIwb24lMjBGdXp6eSUyME1lbWJlcnNoaXAlMjBEZWdyZWUpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNjUgMjk3LjY0MzUgNTEzLjQ1MDEgMzExLjA3NjUgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjMyIDAgb2JqCjw8Ci9Bbm5vdHMgWyAyMiAwIFIgMjMgMCBSIDI0IDAgUiAyNSAwIFIgMjYgMCBSIDI3IDAgUiAyOCAwIFIgMjkgMCBSIDMwIDAgUiAzMSAwIFIgXSAvQ29udGVudHMgMzggMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMzUgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjMzIDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMzUgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagozNCAwIG9iago8PAovQXV0aG9yIChZZWh1aSBMaSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTIxNzIwNDUzMiswOCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTIxNzIwNDUzMiswOCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlIChZZWh1aSBMaSB8IEN1cnJpY3VsdW0gVml0YWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMzUgMCBvYmoKPDwKL0NvdW50IDMgL0tpZHMgWyA5IDAgUiAyMSAwIFIgMzIgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iagozNiAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxOTI2Cj4+CnN0cmVhbQpHYiFTbGFgPy0qJkFAQltxQyY3PkEnPjk2Vm9VVkZkQGkoSjgxIUBJP1UvUiQ6NWpuQywkRmE8b0YqdHJVJ049dEk+TG9JJGBLS1hUKGNRMFU+WHVgRmU7TTRuODhTTzU+XCFdVkAwJksjYWdXXDMnRDlNKSU+OzlOcypeQ2lcPWUyJDpKalVJPyozRDkvXzxKQm03cWRFNTxeZW5BR0gpNTddRGM3Sz9ycl9rNEYrb0RJYklIPz1UbF5BLm5dTmkkSSwyX2IxTFZFX0ojbCFxJ0QmJ3VMM21QPzlyQlwnTENHME1MK0huSkI2ciRwIy4tSXJhKkYzcmdxM11CKlpGTjVCayM3PTYuJyZdYiEkLD0vPiE3ciM3V1Aqc0xuL3FgXCk7OkciNGlUMSREQVBAXGZuPC5FY1hAWE1KL0NALW9yOWMkMkFYOmM5X25DL10kYlBdUlRsPSFWUyVcIyFMSHMjS1x1Olo9TkYpXUxiSDxtXDNWJmRxNXNgLlM2SEFLNVpCOCU1VHBiKlcmNWlOWVRDcF1Kai1cU2tObVtuXSdDYWxeKmNkbHEjNGomSFtvPClkTjdsLDo1TydQOEFhYEowaE5gQmInPWJmPVdZVFA2LSF0ZzxzL0EsWUpcIkhGQlZqWUxUdWxeZ2RKWm5NWCE7c2VsQVxqKG9CcmlDKSM7JmJsPks5I0hrK1ksJ187K0hOI1xyKzFwTT82NXMhTGx1P2cjXSdqV1VlWyUxMkBpbko3L1NEP2FGbk4tZFgwOWg6QnFwZ2VpP0hJMihsPUdpUSxSMUdCPkx1LkZJNVMhTW0xXy5wNyhXWVJkRkBZT1c9JXJIZCQ4aGY4SHUiaWRoOUxXYnU7ZzlUIk1nVStIMDVWYF8+PkBKcVlrV0RBbG8vV0onLUtgc0twYmdBRD8wPUEsLGEoQiY3J0wiZEVUXztjXVJzRk5bYlk8WjpTIlxeJE9LRDA+UiIqJCVBMTkoOCotQTRQalpPPVA3QilLZk0wIzZEVGVicG0mO0JwMjkvZnA1OW0jWDw4cmVuMDw2QmMlK1snJjUxVkFqLipMREJAPFRIOiFQRXAkcj0/KFQ0PTY9bSFcQUNzPGFPXWpZbi9lLTUkNnBCUFkpbEEiVG9WcXQtamYpZmwvWTgmUlMzb2Q1ZCM4W2hOcGorJDpNdU1PZmVRdT8rTEtuRC9hQzBvcjMlMC1hWkkhTCUqWS09b0pmXSFfTT1WSlxUJmxnIz9zXyhudWpFNltIc15jbmIyWWNSXmxiQicqcCM0LmM7SSZWR1Q6Xyhob2xPblpjdWVxJipPIkohUWtzMlonKFNlaFlERW84UWAzTGY0aVo6Jz42Wl1BKyQzRmZhbThQJy1XTG4pLidfW142XEMqS2AnWSohZVQ5bSpnOFpUKTFHNT1xNzNMbHQ3UWxrNldSXGhtJDtkWmMuIjkzSkdDI05vKEYialZCZCJwdVR1bGhoZ1xMJiZDNmMpJyghZ1pIZWRuI1AnL2lrYTJGRGUnJnFTS3MpdF4kUHBeVTFrYDQwJ1g0SEZmSmRbODJNKWZcQ1MsWUEpMjBbQ0chL1hWZmEsQENpTjNVJl0pZ1djZEUhSkMrQkg9SytoPDtjWVdlZkdWNCQ9OylQTC9tVVA8Q1RUbm1GQlJsOFo1VWg4OCdIQGpkTTI8cmVeYUQ4VWl0cFoycjNlQDpqKkNrQ2w2cz9iRWVrNltJQ2Q1PmlBVVQ3ISIlYT5yW147OTtsTEkkIm1EdFRgTVJOMWk2NFleJW5cS25TVzxkV1BPPjBrIWxDPSFnSUR1UD1qOmRzQWlnWT9OaWRLOTFzYSRbJlNFbiE6RTwhcG9yWDdcWzs0bk88S2BhPyM9Lj5WPTBaTG5wNlFWU09AUC9bPDhTb2RvUXNSUi0pTSwmci03MT4/PltdRGEwPDM/cSZiPXVfZSk3PVMiKi5XSUJdcFVDV2hqKmR0T1ZxZEV0Y05VYS5fTW01SXAnTW8qIyJZVXE4Pk80Ok4/TSwlWSJlZ24pcFNgOk9rUkw4YiQqaWBLLVUoJGkpW1duZTduRzhZVGpVKTU1S0FGO1lmVTY7Zk5VQVc4Ry1wWFlSUCVnckBwYilQMVw3TC5GN2xVZT9uZVMjXEJVOTc8M0pZKFtTcTo/JVdLaS41NVZMQD8objxcXUFnS2wyUF01TSNoKG4wTV9KbTxiR0hEIzA9NjQrS2BYJkUzL2RJbFkuXWJKblRDKUEubSIuYV9QN2djaFpTIks8LTEkKVxfNEhNblE7LUZxbXBQcyU0NSovZTs3WVxLIj9iUXBRKHMyJDRnaklGU1tfbUVhKVw5YERcJC9lVF5Fb1s6cmlHbz0+IjJDTmY2YHEpQzhsYl1nOCgpLC1LLy1JIlsxcmNjNDNDOnVVIVRVLVUhZClnVHBRMl5zOidNa2BfSGM1T00sdV1cXDRCTEY8KDdcNkQ7Ok9GQkRDRnBGVmpmRGFrLUFqTT9hTz5mNmA2NkEwNWliTjo7K0YsRFJ1QHUmTTcmPD5pYlRTMnF0ZypmJDZTK09LakVZU0dXVk4iaXBgfj5lbmRzdHJlYW0KZW5kb2JqCjM3IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDIwODAKPj4Kc3RyZWFtCkdiISRHZ0sqJmkmO0taTidRWmpYTGhmU2pEIml0UGQqUnJBNj0/LTRETTA1SW1Ga1UmRC5xZFRPNXQ3MiQhRkI9KERdMkM5OkY4K0lxRCphYSdbaGRCYidXXSR1WkBSI19oZS9PTUQ2M11FZUUqLywsUSNpWkB1J11SOSlBMV5aUE4/R0hpKShuTi9hQmBfbV1eRUNfPiFzWiNrL2BzOVtkTjlPdCFwbmtmcmsqQm9tYThrZURZSWk1QkVaQWZqLjYwYikjayEoMmBLUVU/YjwuM04nMmQ1K3JVWGxHM2RsZiYlVzN1ayFeSFYya0JFaEI6MkBcVjAjU2tsLDhKbU5vLEkqQHBBXlhUKUJwaEsrRy1tNDdqcmsrYnFiSWZQQVJhRCRHYmtJMjI3YCs1cmRoaylbYSYjTyM9UjZvaDpfbG1fODU7cCQ+MyptWilPKCRcXGM7SDQrT2s6a0UpJ0woS0wyMU8kU3JRNGotMF4qTl1mdSI6Ok9OQCxccj5VMkQjL3RvMzJaP1MqVkBYVU47bE1VO2poajpdSkFtPSU/MjNKVVVETCw6aHIjWmw2K21qLlJjYUQjbzQqZkUjVGc2NyRHYEV0W0hkcWQoaDohXzQjZTJyRVQ6T2cqK2heTkZdO200ckxuMS5xTygjLVVKYSg7MU1bcz0xQU9rPldRYFlYLlVdJk1VU2dSVTkiN2glLVtJaFNZLCI0dFFfTXMiI3JAaE5cbHRTWy5OSGBYJS9HZHFwUGc+UTghJERXYl8kTilnZUIpZypqXHBwTkZQK2BMVj1bYT42OCpGTmk7KjBYX21pNmI9KnVpa2dqSmZcaGlGOV9WNG9aJ1twb3A8OUwhL09aJGRZLig4KSZfKj9wI1R0XylwJW0/TlI3dSdtL0tvTnRcbT9KXUBKM3NYdW41blRMPkciPmEpaTVXW289REgwI2BVRj1KWldPJG9uQ0wnK09YNVRqYiVSUC4+VSooOVFNbzk8QTx0XDc+LyFqQEdFRmFVRjEzTEUxQlRKaHVmQllDKz4tQDZEYFdwYS0/bFM9ZVZLSiQzdFNxTk10bkAlZCsqSWxxKFVtWz03TydPMWRMWj80K0I7YURnZyI8PSUxJks0QlY0J0dddXAzbl08Rypla18va2w0Kmpva0RjWE9gMjZQNT9RZTgtYFkjZUYlUm04K2ZbZT5RKFc3OD1fIypTT2ZgL1YmTUZIU0ckMktAUzUwK14+YyNTPGdwJlY3Tj9NXDo/X1E5QkIqK15dJ2c0UC4icFJQJ2UtUEZDJWNrIkJTbEEnUEBkaSQkazlrOyckWTMsUFldZjxgU09tKCgiKTRzUi5BPEZjZTdONmMjNVtsTScpb0xSbWU2TysoYFE+OiwnP2lkSEYtaUorIyo+Zz91dVdyRS9sLWgxNDxUZCkhTC9rPG1fYCdgNT4kdC9xKlcnN0IrX0Bkaz1UXjYkPCZVQ1NQcmZqcXNQKjcqX0w3QG89LyIzaWVwL1pLUmVfIWVqSFhGY0xURiN1amRmM04mZUBBaHVoVFYiKklXbTI2YnJKP0xaRmJWIj9MVmQmOGA9aXJtcWZnS3VRbmUhZmtOTTJCPUUkXS5xRVhcRlFRKlthMCZuWVNkXD1VPzQoaEB1bmAkRmlSW05UZENWQ1IoLytbWUIyLU9tR0ZXQDA5bW1pQ2MxPTs7NUEoXiQ7QFYvZnMzMCFEWVhaJCguWmo8YT9WQEk4Pm1uNXM/PF5WK3FMIyg8UjJycyI9dDBbLGtsMycsaz5WbSFTNyphZmg1M0hpbi1PJFcsa0Z1XSVtMyFMZFhJYUUqbUBSWSVhKzIsUi46NytyOThhZC5iLlQjUDJSRy9qMzpCPzUzUWRAQ11SNF9rbSQ8MC5eJVo0WUpqbF1SUihcI04rZEU8N0s4ZWEnI0EyM0BlNnN0TnA4Pjo4WE5TZDJaPlUlNmJcJSJqXGo/QnNbTDdBQmA2Y14xWCpKTW01JENVP082LUVocS5tNVRkUyhDXigwRiFIQWJmWldEVkdsYD40XltmODo3UERyOy1ePU5lZ1ZyI2JQcy1iYShobCZFYCEhQ29PPVo8Y3E1QlxfKisuT0QkJD9VXUpzWjhwaDBjRGQpJFVvQDtPbWlnTStrI1orLiduXyYnOyxPMlg7a2U4akFiR0AwSDRycEMqTEQ3JzskVjI2ZG1sT20sNGpBL0hXVV5MQ280XSk7OzwnPEhsLklJW1xbNlcwdTctSnVrR1FTIk1hPzMtanMjTDRcLScwQ0dEW0BacS1kKygyRTQ7ZyQ7I2xqKFR1OjMpW2NxPV46RTVxSThpZmZmJCNAKChmbiNgdDslOVlZclROMCVtYzx0NVNMXz5EVmJDOXBhcThDLTFRdCZual1wXzpMTUNSSjlsQ0NSST8nPWptXCpoT3IxXkwpJi5uN3VyNUVFN21MNWY1J1YmUWtwYDo1TC4xPGI9XEV1MlhrSStSbjRxZ1okPllLM11JRD0+NydOLm8xa0pxaFZfIzFtUyN1SXJJK1VYRzouRV5BU1hDc0tHWygyJiJAZFRRVj9dXHE+MnQhcT0nN1ViRTFlUEVKWzlOYDgjc0UqcC0mZ1pgLkZlUEFWMyJjVlZbazhLaFAoUUFROidKJWY5PUs4O29nXzZWRzYrP1NiXyZTT2o7UCo1V1NRP14yYFsxMlc9SWxYPWJtckFmN1tecj0qTFwlR3RzZ1RbdCImV3E4ZS0yRz1XcDhBMTxKXzEsN01mK2RFO2w5Ry9lZVpBfj5lbmRzdHJlYW0KZW5kb2JqCjM4IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDI0NzYKPj4Kc3RyZWFtCkdiISRIPyRHIzQoNUQ7VC8sJUxyRjtGQ0tPc1NrKDFGalVvQVZUaGYhcE5Dalw4ZElaRmNOXypJbCdOQnJSbT9uQ0ZCYiJuOHQ0dStdci0jbS8/LnUvIihwSTVLKDNoOTdWcExyLVVxYDptYUVKRUBfP2xAaS50dVF1V1BKLkNMaDMwIixUXTNoMWBeMFolKExJanNGLUxNV1tRK0VjY1UiNCt0KlFkR1VoSSE3ZFYodW06S3FxOFVsbWRLUjVLRFkzOyU9QiFlY1xIRklxQikrKGUyMGg0RGpJc1VbS21YaS48Zy9VZiUoI1pjI1VrIWUudGQ9XClmdVlfT3NfPlAhYj5UaUAtMGM7V09xYS9fOmVAKEtfYTBNbXFZUGdcOVhvcUchXT5pVkdHYEpUSF0zaTUvYT0wUjtuODgkbTNPLnQsYFg2WHRYRDI/Qig/V0YyZkwrRDRaYHFYNjgoRTFhJ14xPFdcJksoS1ozVjkmZGZhLVdyPGJHZiFeUztEQUk9SWkwcGgjSVE6bDUkPlNZXU1dWTNhMCxjaHBPOFFKZicqQDpna25yUi5cPFEuOSczZnE8W0tsTV5NP2RaRHAyVz4qWFBjWmk1XjtwXkx0WE4sbEdIRW0rLlpWQShTVSxOXSFTW1xJLkpSKUtvaygkai5SXlBNK3Jfc1Q1N19xb2cpUVZUQzZVMmk5NzwlYXApPW1CKFVBak1TRWFwYzlGYTphMWVIcVo9NWM1LixNVm9kVT8uQyhfTDRNcyxmayY/TTJXXm5xUk9sXGdzQjYrM29bZzlpYjdeMUU7PkY5ND5DLCxbKT5RSjpnaDtBMDk1XTdSOld0TkVgKyYnaikjTSEpaFRDaUZgRmhPRkRFKicmPko6bVw4VWpgJDppNlU+OFkxcV9FXj1fK107VSc0SjNuTmhCZixcXE4waldcK0oqO2xIX2RPO0MrS1U1PjlqazdwZUROQWRvMmA9cDxQPC4xOzRFSS4qSD5eVDBtaFhbbUwrTTZXU2tLXFtnJGglUUdUXUJEOiMqVWNrSU4uTip0SjkzQ1VgQGs7NF1gPD83PkQ9V2lmbTVuVW1UTkZRW3MjJSg9MHMqY0hJJnVYdF9TOy4lUVVIZytybCEyKUIqLyY/aDZAMSxpNj9uZ1o0LlRpa186UzNmKmxYbDNnZ1dKRzVAQUlKQUZVIlkwVS1rPjIwYzJAVV1IUEQiY2o4PWtDMG51U2BBV1ZYLSNjLGlcT2lpUC1ZMlNJWzgiS1IwL1dzX3RBQV0xODduL1JQdE50M0E0bUVQSVRjNnBUbkciKFYmPVc2Jlp0ZW11PWByVTBfXkJDTkUxZlpkcU0vTHJSMiVcTE40NyMsVVYmNztDXD9lWjFPdTMmND5XRC9abyFzKT03YVs3WjxaTyhqbHRdRXReJ3B0c3AzbFJAIi5dPj10XWR1KF1VRl0wV1w3JEVDQUNQTzZmbzVEa2JCQV1OM0ZxNkkpZ0lYK2JBP08/U0wtXS8sME1KMyslb0IkTi5sM1whOTY2KlpoaTVtVkdhQyQvSVNGRTY4VCcsKj07VnFUb2FqOVZxJWlYSFlIXjExVm9PbUspVUZwbyRgaVFha00sVkg9MGQ9WCIjTlM6LS4rPlA5PiY4VWxwZixhOT9GOFo0LktSNWU0K0w8al4iWUpwcWh1OFZ1K0dVRlYoTj9rLUBAUypWV2NyS15ZXGlFPWwnTFkjREBUTnFZVjsyY1k7PFZyZGojKGdxMkVKcWslKWUtPl0jYiktZ2E8OTRmN2E2J2h1NC9hLmU+QTJOOCddcT1bJmojKXRXOzJASFRRX0FhM1NlSEZIIS1xOVpoYCxZMSI9SyM7ZGddT2FYU3QpMTROMEIqSWxZOFtUN0U4XEpCNSZHL0FfOU06O3NpSjExLENCYCIpPGNLZF9ATHEiI244TmE9MmdEKGQsR1BWYF05OWoiOyptK1FfX0I/b0AwUSowTVheVkdNSl9tUDxrbS5ZSSQzcmo6UT5tU3VxUUFkVGpnZCJUTVVRNCZQTDQoO3A2V0BWcCVbbVI4WFpWSkBaRGQhIkw0RGJSTFdjQzphYDNaSWhdblA4cWZuSk5aQSNpPDVQT103SmVqYW51LDc/JyZURzJJYic3I04iNSJxKVI4UWpJZGdZT2wpM19La1NgZXI+X2RHb0kyZCtrRXU2MztTMVtrPjYiYCg9XD9CdDVBJjNTWUVAZXVxUldLbVZuSl1wNUlBZXJXPkZ0YDcsRFZVXnJzLmRYXENYKzRUYSsqIkBMVGNMNSJhdUJtVzJYWjxgalpFVTciMltaJl8pSTM4Jy9UQSUsTSk0bks4WjFnLDRXR2xSYVVoOEhkPV1BKGVtO3M2LTsoNmYoTGotNyZLYSlrN3ApUiNqaGdJRjNxXF0qQmI6RyEsOG0wLjdGS1BnaS88YGgsR1VTQ1lIb2JqdSJFTUMxQTdGKFNKS2RnZkleRkkhSTczYSJDJWhdJUA0aSp0IkE1WEprMFwlTylwPGRMaVZcOGtVO0okVEFgPipUXXBtVEEvRTE+TzleW1BeY0JQdV50cyQiUDcxYDU/IkVwW2JqMi85VC1DRj4mIjBnVyFLViNqKm0uVCtsaCYrLjwkZUNZQlpmJFYsY2YhWFY6XEZGUmolZ28/IiFYPWJFbClBckFZUzFKbzA/VUMuaEo0OjNiWlI9ImxoUCovW1tDJjdKMFs1I0UoYFItRmFFVG1BL08+VzNTL1M6QVRxI3VrYUFLSFwpbWc9RHNtOVBDaEBbbGhRbjlyKjVKNGFmNWplOlkqdDRePWZKOlhSYnNFaz9EPWkhaSIpKls3Q1BuWWknIWNlXTpSc1FVKzNfIWQpc09XaF0wMEpsOStVQG9CYiIzUEpdRDJORmFqUFpBImxMSy9DajguXUVRR2NAXGtgU0syY0BeVURgOUE3VGsjI0o5Q0pZTE1rcm1kIk9GJXU/WVM7aWFrc11eci9BNDs+dTZVSSoxQU10c1A1aChPR2skJ11FT3JUYEBdNnRUZnVMIllsTz0iV1xyNjxsKm9rIVtvP01kLjlfMktMSjhQQ0dMRS9ddCtKaGJXa2tiIXNScFctOyFbYEk/UUpEWUJOLFlQRzRANE0/OGhnXEdRaD42Sm0yJGJzZVdJNil0XGsxbEtwKnQ1UFEvWHNMMWRZKSswYFZyXjZWSm1cVW03PV5XZ0siJlBYa3UmWUQ4WFosPy8tXSdKIV1JWVpGLGE9aGNgJltLQGNKb0Q9ajpNNnNOJV1GLkY9bFtDbnVFUyxXTlA0S2g/fj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAzOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEyMyAwMDAwMCBuIAowMDAwMDAwMjMwIDAwMDAwIG4gCjAwMDAwMDAzNDIgMDAwMDAgbiAKMDAwMDAwMDQ1MCAwMDAwMCBuIAowMDAwMDAwNjExIDAwMDAwIG4gCjAwMDAwMDA4MTUgMDAwMDAgbiAKMDAwMDAwMTAwNiAwMDAwMCBuIAowMDAwMDAxMTgwIDAwMDAwIG4gCjAwMDAwMDE0MjEgMDAwMDAgbiAKMDAwMDAwMTYxMCAwMDAwMCBuIAowMDAwMDAxNzI2IDAwMDAwIG4gCjAwMDAwMDE5MTUgMDAwMDAgbiAKMDAwMDAwMjEwMiAwMDAwMCBuIAowMDAwMDAyMjkxIDAwMDAwIG4gCjAwMDAwMDI0NzggMDAwMDAgbiAKMDAwMDAwMjY2NSAwMDAwMCBuIAowMDAwMDAyODUyIDAwMDAwIG4gCjAwMDAwMDMwMzkgMDAwMDAgbiAKMDAwMDAwMzIyNiAwMDAwMCBuIAowMDAwMDAzNDEzIDAwMDAwIG4gCjAwMDAwMDM3MDEgMDAwMDAgbiAKMDAwMDAwMzg4NyAwMDAwMCBuIAowMDAwMDA0MDc0IDAwMDAwIG4gCjAwMDAwMDQyNjEgMDAwMDAgbiAKMDAwMDAwNDQ1NiAwMDAwMCBuIAowMDAwMDA0NzQ2IDAwMDAwIG4gCjAwMDAwMDUwODkgMDAwMDAgbiAKMDAwMDAwNTQzMiAwMDAwMCBuIAowMDAwMDA1Nzc4IDAwMDAwIG4gCjAwMDAwMDYxMjQgMDAwMDAgbiAKMDAwMDAwNjQyMSAwMDAwMCBuIAowMDAwMDA2NzA5IDAwMDAwIG4gCjAwMDAwMDY3NzkgMDAwMDAgbiAKMDAwMDAwNzA1OSAwMDAwMCBuIAowMDAwMDA3MTMzIDAwMDAwIG4gCjAwMDAwMDkxNTEgMDAwMDAgbiAKMDAwMDAxMTMyMyAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw4NWFkNTFmZTU2YzcyZDFmMDQ1NTU3ZmRkMTdlNGIwNT48ODVhZDUxZmU1NmM3MmQxZjA0NTU1N2ZkZDE3ZTRiMDU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDM0IDAgUgovUm9vdCAzMyAwIFIKL1NpemUgMzkKPj4Kc3RhcnR4cmVmCjEzODkxCiUlRU9GCg=="><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> CV</a>
+<nav aria-label="Main"><a href="#about" aria-current="location">About</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#service">Service</a></nav>
+<a class="cv" download="06_CV_Yehui_Li.pdf" aria-label="Download CV as PDF" href="06_CV_Yehui_Li.pdf"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> CV</a>
 </div></header>
 <div class="wrap layout">
 <aside>
@@ -114,116 +112,101 @@ button{padding:6px 9px;font-size:13px}article h3{font-size:17px}
 <main>
 <section id="about">
 <h1>Hi, I’m <em>Yehui Li</em>.</h1>
-<p>I’m a postdoctoral fellow in the Department of Electrical and Computer Engineering at <a href="https://www.hku.hk/">The University of Hong Kong</a> (HKU), where I work with Prof. Yi Wang.</p>
-<p>I study how devices at the edge of the power grid can make decisions locally. In one project, we developed a way for <a href="https://doi.org/10.1038/s41467-026-78319-w">electric vehicle chargers to coordinate in a microgrid</a>. I also study how to track carbon emissions as electricity flows through the grid.</p>
+<p>I’m a Postdoctoral Fellow in the Department of Electrical and Computer Engineering at <a href="https://www.hku.hk/">The University of Hong Kong</a> (HKU), where I work with Prof. Yi Wang.</p>
+<p>My research focuses on how distributed energy resources can support a reliable, low-carbon power grid. I develop lightweight learning algorithms that run on devices with limited computing power, from forecasting rooftop solar generation to detecting electrical faults. I also design distributed optimization methods that coordinate electric vehicles, homes and virtual power plants while limiting how much data they need to exchange.</p>
+<p>In parallel, I develop carbon metering methods that trace emissions from electricity generation through the network to individual consumers. This work connects where and when people use electricity to the emissions associated with that demand.</p>
 <p>I received my Ph.D. in Electrical and Computer Engineering from HKU in 2026 and my B.E. in Electronic Science and Technology from <a href="https://www.hit.edu.cn/">Harbin Institute of Technology</a> in 2022.</p>
 <h2>Research interests</h2>
 <ul class="topics"><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M8 2v3m4-3v3m4-3v3M8 19v3m4-3v3m4-3v3M2 8h3m-3 4h3m-3 4h3m14-8h3m-3 4h3m-3 4h3M13 8l-4 5h6l-4 4"/></svg>Edge intelligence in smart grids</li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M8 18h8M6 15l4-8m4 0 4 8M12 8v5l-5 3m5-3 5 3"/></svg>Distributed optimization for energy systems</li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3C17 6 7 2 5 12s17 14 15.5-9ZM3 22 16 9m-6 6v-4m3 1h4"/></svg>Power system carbon metering</li></ul>
 <h2>News</h2>
-<div class="event"><time>2026</time><div>Our paper on <a href="https://doi.org/10.1109/tsg.2026.3758119">virtual power plant coordination for frequency regulation</a> was accepted by <i>IEEE Transactions on Smart Grid</i>.</div></div>
-<div class="event"><time>May 2026</time><div>I joined HKU as a postdoctoral fellow after completing my Ph.D. in April.</div></div>
-<div class="event"><time>2025</time><div>I received a Silver Medal at the International Exhibition of Inventions of Geneva and a Publication Award from HKU.</div></div>
+<div class="event"><time>Nov 2026</time><div>Our paper on <a href="https://doi.org/10.1109/tsg.2026.3699466">unsupervised transfer learning for load monitoring</a> appeared in <i>IEEE Transactions on Smart Grid</i>. I served as corresponding author.</div></div><div class="event"><time>Oct 2026</time><div><i>Nature Communications</i> published our study on <a href="https://doi.org/10.1038/s41467-026-78319-w">coordinating electric vehicle charging in microgrids</a>. The chargers run the coordination algorithm themselves.</div></div><div class="event"><time>May 2026</time><div>I began my appointment as a Postdoctoral Fellow at HKU, working with Prof. Yi Wang after completing my Ph.D. in April.</div></div><div class="event"><time>Jan 2026</time><div>In <i>IEEE Transactions on Smart Grid</i>, we presented <a href="https://doi.org/10.1109/tsg.2025.3608582">a forecasting model for rooftop solar power</a> that learns from new measurements directly on the device.</div></div><details><summary>Earlier news</summary><div class="event"><time>Nov 2025</time><div>We introduced <a href="https://doi.org/10.1109/tsg.2025.3598438">EdgeHEM</a> in <i>IEEE Transactions on Smart Grid</i>. It uses sparse federated reinforcement learning to manage energy use in homes.</div></div><div class="event"><time>2025</time><div>I received a Silver Medal at the International Exhibition of Inventions of Geneva and a Publication Award from HKU.</div></div><div class="event"><time>Oct 2024</time><div><i>Nature Communications</i> published our study on <a href="https://doi.org/10.1038/s41467-024-53352-9">federated split learning for smart meters</a>, later selected for Editors’ Highlights.</div></div></details>
 </section>
 <section id="publications">
 <h2>Publications</h2>
-<div class="tabs" role="group" aria-label="Filter publications" hidden>
-<button data-filter="selected" aria-pressed="true">Selected</button>
-<button data-filter="all" aria-pressed="false">All 18</button>
-<button data-filter="journal" aria-pressed="false">Journals</button>
-<button data-filter="chinese" aria-pressed="false">In Chinese</button>
-<button data-filter="conference" aria-pressed="false">Conference</button>
-</div>
-<div aria-live="polite" id="papers"><article>
-<h3><a href="https://doi.org/10.1038/s41467-026-78319-w">Unlocking Electric Vehicle Flexibility in Microgrids via Lightweight On-Charger <span style="white-space:nowrap">Coordination <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
+<p class="legend">First-author and corresponding-author papers. An asterisk (*) marks the corresponding author.</p>
+<ol class="entries" id="papers"><li>
+<h3><a href="https://doi.org/10.1038/s41467-026-78319-w">Unlocking Electric Vehicle Flexibility in Microgrids via Lightweight On-charger <span style="white-space:nowrap">Coordination <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Xueyuan Cui, Chongqing Kang, Thomas Morstyn, Yi Wang</p>
-<div><i>Nature Communications</i> · Early access  <a class="source" href="https://doi.org/10.1038/s41467-026-78319-w">DOI</a></div>
-</article>
-<article>
+<div><i>Nature Communications</i>, 2026, 17:12246.  <a class="source" href="https://doi.org/10.1038/s41467-026-78319-w">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1038/s41467-024-53352-9">Introducing Edge Intelligence to Smart Meters via Federated Split <span style="white-space:nowrap">Learning <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Dalin Qin, H. Vincent Poor, Yi Wang</p>
-<div><i>Nature Communications</i> · 2024 · 15, 9044 <small>Editors’ Highlights</small> <a class="source" href="https://doi.org/10.1038/s41467-024-53352-9">DOI</a></div>
-</article>
-<article>
+<div><i>Nature Communications</i>, 2024, 15:9044. <small>Editors’ Highlights</small> <a class="source" href="https://doi.org/10.1038/s41467-024-53352-9">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2026.3758119">Communication-Efficient Virtual Power Plant Coordination for Frequency <span style="white-space:nowrap">Regulation <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Mingyu Huang, Cheng Feng, Xiao Cai, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · Accepted  <a class="source" href="https://doi.org/10.1109/tsg.2026.3758119">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2026, accepted.  <a class="source" href="https://doi.org/10.1109/tsg.2026.3758119">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tpwrd.2026.3733897">Physics-Encoded Neuromorphic Learning for Arc Fault Detection at Low-Voltage Grid <span style="white-space:nowrap">Edge <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Yi Wang</p>
-<div><i>IEEE Transactions on Power Delivery</i> · Early access  <a class="source" href="https://doi.org/10.1109/tpwrd.2026.3733897">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Power Delivery</i>, 2026, early access.  <a class="source" href="https://doi.org/10.1109/tpwrd.2026.3733897">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2025.3608582">Toward On-Device Distributed Photovoltaic Power Forecasting: A Tiny Online Learning <span style="white-space:nowrap">Framework <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Dalin Qin, Taoyu Lu, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2026 · 17(1), 733–745  <a class="source" href="https://doi.org/10.1109/tsg.2025.3608582">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2026, 17(1):733–745.  <a class="source" href="https://doi.org/10.1109/tsg.2025.3608582">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2025.3598438">EdgeHEM: Sparse Federated Reinforcement Learning for Home Energy Management at the <span style="white-space:nowrap">Edge <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Xianhao Chen, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2025 · 16(6), 5602–5614  <a class="source" href="https://doi.org/10.1109/tsg.2025.3598438">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2025, 16(6):5602–5614.  <a class="source" href="https://doi.org/10.1109/tsg.2025.3598438">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2025.3574721">Edge Computing-Enabled Peer-to-Peer Energy Trading in a Local Energy <span style="white-space:nowrap">Community <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Haoyuan Deng, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2025 · 16(5), 4058–4072  <a class="source" href="https://doi.org/10.1109/tsg.2025.3574721">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2025, 16(5):4058–4072.  <a class="source" href="https://doi.org/10.1109/tsg.2025.3574721">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2024.3482363">Lightweight Federated Learning for On-Device Non-Intrusive Load <span style="white-space:nowrap">Monitoring <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Ruiyang Yao, Dalin Qin, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2025 · 16(2), 1950–1961 <small>ESI Highly Cited Paper</small> <a class="source" href="https://doi.org/10.1109/tsg.2024.3482363">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2025, 16(2):1950–1961. <small>ESI Highly Cited Paper</small> <a class="source" href="https://doi.org/10.1109/tsg.2024.3482363">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tim.2021.3130926">A Double Lock-in Amplifier Circuit for Complex Domain Signal Detection of Particles in <span style="white-space:nowrap">Oil <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Changli Yu, Bingsen Xue, Hongpeng Zhang, Xingming Zhang</p>
-<div><i>IEEE Transactions on Instrumentation and Measurement</i> · 2022 · 71, 1–10 <small>ESI Highly Cited Paper</small> <a class="source" href="https://doi.org/10.1109/tim.2021.3130926">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Instrumentation and Measurement</i>, 2022, 71:1–10. <small>ESI Highly Cited Paper</small> <a class="source" href="https://doi.org/10.1109/tim.2021.3130926">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2026.3750673">Non-Stationary Residential Load Forecasting: A Dynamic Cloud-Edge Collaboration <span style="white-space:nowrap">Approach <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p>Dalin Qin, <strong>Yehui Li</strong>*, Yu Zuo, Chaoqiang Jiang, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · Early access  <a class="source" href="https://doi.org/10.1109/tsg.2026.3750673">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2026, early access.  <a class="source" href="https://doi.org/10.1109/tsg.2026.3750673">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://doi.org/10.1109/tsg.2026.3699466">Unsupervised Lightweight Transfer Learning for Edge Non-Intrusive Load <span style="white-space:nowrap">Monitoring <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p>Taoyu Lu, <strong>Yehui Li</strong>*, Ruiyang Yao, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2026 · 17(6), 5969–5982  <a class="source" href="https://doi.org/10.1109/tsg.2026.3699466">DOI</a></div>
-</article>
-<article>
-<h3><a href="https://doi.org/10.1109/tsg.2026.3750558">Trustworthy Smart Meter Data Collection via Optimal Blockchain Node <span style="white-space:nowrap">Placement <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
-<p>Ruiyang Yao, <strong>Yehui Li</strong>, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · Early access  <a class="source" href="https://doi.org/10.1109/tsg.2026.3750558">DOI</a></div>
-</article>
-<article>
-<h3><a href="https://doi.org/10.1109/tsg.2025.3542544">A “Smart Model-Then-Control” Strategy for the Scheduling of Thermostatically Controlled <span style="white-space:nowrap">Loads <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
-<p>Xueyuan Cui, Boyuan Liu, <strong>Yehui Li</strong>, Yi Wang</p>
-<div><i>IEEE Transactions on Smart Grid</i> · 2025 · 16(3), 2246–2260  <a class="source" href="https://doi.org/10.1109/tsg.2025.3542544">DOI</a></div>
-</article>
-<article>
-<h3><a href="https://doi.org/10.1109/pesgm52009.2025.11225645">Can Forecasts Enhance the Performance of RL for Home Energy <span style="white-space:nowrap">Management? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
-<p><strong>Yehui Li</strong>, Yi Wang</p>
-<div><i>IEEE Power &amp; Energy Society General Meeting (PESGM)</i> · 2025  <a class="source" href="https://doi.org/10.1109/pesgm52009.2025.11225645">DOI</a></div>
-</article>
-<article>
+<div><i>IEEE Transactions on Smart Grid</i>, 2026, 17(6):5969–5982.  <a class="source" href="https://doi.org/10.1109/tsg.2026.3699466">DOI</a></div>
+</li>
+<li>
 <h3><a href="https://scholar.google.com/scholar?q=Lightweight%20Energy%20Management%20Strategy%20for%20Cloud-Edge%20Collaborative%20Virtual%20Power%20Plants">Lightweight Energy Management Strategy for Cloud-Edge Collaborative Virtual Power <span style="white-space:nowrap">Plants <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Mingyu Huang, Yi Wang</p>
-<div><i>Automation of Electric Power Systems</i> · 2025 · 49(20), 125–135  <a class="source" href="https://scholar.google.com/scholar?q=Lightweight%20Energy%20Management%20Strategy%20for%20Cloud-Edge%20Collaborative%20Virtual%20Power%20Plants">Scholar search</a></div>
-</article>
-<article>
+<div><i>Automation of Electric Power Systems</i>, 2025, 49(20):125–135.  (in Chinese) <a class="source" href="https://scholar.google.com/scholar?q=Lightweight%20Energy%20Management%20Strategy%20for%20Cloud-Edge%20Collaborative%20Virtual%20Power%20Plants">Scholar search</a></div>
+</li>
+<li>
 <h3><a href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28II%29%3A%20System%20Design%20and%20Validation">Distributed Carbon Meter System Based on Iterative Calculation of Carbon Emission Flow (II): System Design and <span style="white-space:nowrap">Validation <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Weihan Bao, Te Zhou, Ershun Du, Yaowang Li, Yuliang Liu, Ning Zhang</p>
-<div><i>Power System Technology</i> · 2023 · 47(7), 2682–2695  <a class="source" href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28II%29%3A%20System%20Design%20and%20Validation">Scholar search</a></div>
-</article>
-<article>
+<div><i>Power System Technology</i>, 2023, 47(7):2682–2695.  (in Chinese) <a class="source" href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28II%29%3A%20System%20Design%20and%20Validation">Scholar search</a></div>
+</li>
+<li>
 <h3><a href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28I%29%3A%20Theoretical%20Method%20and%20Analytics">Distributed Carbon Meter System Based on Iterative Calculation of Carbon Emission Flow (I): Theoretical Method and <span style="white-space:nowrap">Analytics <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Yaowang Li, Yuliang Liu, Yi Wang, Weihan Bao, Te Zhou, Chongqing Kang</p>
-<div><i>Power System Technology</i> · 2023 · 47(6), 2165–2174  <a class="source" href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28I%29%3A%20Theoretical%20Method%20and%20Analytics">Scholar search</a></div>
-</article>
-<article>
+<div><i>Power System Technology</i>, 2023, 47(6):2165–2174.  (in Chinese) <a class="source" href="https://scholar.google.com/scholar?q=Distributed%20Carbon%20Meter%20System%20Based%20on%20Iterative%20Calculation%20of%20Carbon%20Emission%20Flow%20%28I%29%3A%20Theoretical%20Method%20and%20Analytics">Scholar search</a></div>
+</li>
+<li>
 <h3><a href="https://scholar.google.com/scholar?q=Metal%20Particle%20Material%20Identification%20and%20Size%20Estimation%20Based%20on%20Fuzzy%20Membership%20Degree">Metal Particle Material Identification and Size Estimation Based on Fuzzy Membership <span style="white-space:nowrap">Degree <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
 <p><strong>Yehui Li</strong>, Zhiyuan Ning, Bingsen Xue, Xingming Zhang, Hongpeng Zhang</p>
-<div><i>Chinese Journal of Scientific Instrument</i> · 2021 · 41, 24–33  <a class="source" href="https://scholar.google.com/scholar?q=Metal%20Particle%20Material%20Identification%20and%20Size%20Estimation%20Based%20on%20Fuzzy%20Membership%20Degree">Scholar search</a></div>
-</article></div>
-<details><summary>Patents and applications (4)</summary><article><h3>An Energy Management Method and System Based on Sparse Federated Reinforcement Learning</h3><p>Yehui Li, Yi Wang, Dalin Qin, Yaowang Li</p><div>CN121578652B · Granted · 2026</div></article><article><h3>A Distributed Charging Coordination System and Method for Electric Vehicles</h3><p>Yi Wang, Yehui Li</p><div>CN122852338A · Published · 2026</div></article><article><h3>Electric Meter, Edge Server, Cloud Server, and System for Electric Power Data Analysis</h3><p>Yi Wang, Yehui Li, Dalin Qin</p><div>US20250362328A1 · Published · 2025</div></article><article><h3>A Carbon Metering Method for Power Systems Based on Generalized Nodes</h3><p>Jie Ji, Yehui Li, Yaowang Li, Fuqiang Li, Te Zhou, Yuliang Liu, Weihan Bao, Shixu Zhang, Ershun Du, Ning Zhang, Chongqing Kang</p><div>CN117116374B · Granted · 2023</div></article></details>
+<div><i>Chinese Journal of Scientific Instrument</i>, 2021, 41:24–33.  (in Chinese) <a class="source" href="https://scholar.google.com/scholar?q=Metal%20Particle%20Material%20Identification%20and%20Size%20Estimation%20Based%20on%20Fuzzy%20Membership%20Degree">Scholar search</a></div>
+</li>
+<li>
+<h3><a href="https://doi.org/10.1109/pesgm52009.2025.11225645">Can Forecasts Enhance the Performance of RL for Home Energy <span style="white-space:nowrap">Management? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></h3>
+<p><strong>Yehui Li</strong>, Yi Wang</p>
+<div><i>IEEE Power &amp; Energy Society General Meeting (PESGM)</i>, 2025.  <a class="source" href="https://doi.org/10.1109/pesgm52009.2025.11225645">DOI</a></div>
+</li></ol>
+</section>
+<section id="patents"><h2>Patents &amp; applications</h2>
+<ol class="entries"><li><h3>An Energy Management Method and System Based on Sparse Federated Reinforcement Learning</h3><p><strong>Yehui Li</strong>, Yi Wang, Dalin Qin, Yaowang Li</p><div>CN121578652B · Granted · 2026</div></li><li><h3>A Distributed Charging Coordination System and Method for Electric Vehicles</h3><p>Yi Wang, <strong>Yehui Li</strong></p><div>CN122852338A · Published · 2026</div></li><li><h3>Electric Meter, Edge Server, Cloud Server, and System for Electric Power Data Analysis</h3><p>Yi Wang, <strong>Yehui Li</strong>, Dalin Qin</p><div>US20250362328A1 · Published · 2025</div></li><li><h3>A Carbon Metering Method for Power Systems Based on Generalized Nodes</h3><p>Jie Ji, <strong>Yehui Li</strong>, Yaowang Li, Fuqiang Li, Te Zhou, Yuliang Liu, Weihan Bao, Shixu Zhang, Ershun Du, Ning Zhang, Chongqing Kang</p><div>CN117116374B · Granted · 2023</div></li></ol>
 </section>
 <section id="experience"><h2>Experience &amp; education</h2>
 <div class="position"><time>May 2026 – Present</time><div><h3>Postdoctoral Fellow</h3>The University of Hong Kong<br>Supervisor · Prof. Yi Wang</div></div><div class="position"><time>Feb 2023 – Apr 2026</time><div><h3>Ph.D. in Electrical and Computer Engineering</h3>The University of Hong Kong<br>Supervisor · Prof. Yi Wang</div></div><div class="position"><time>Sep 2018 – Jun 2022</time><div><h3>B.E. in Electronic Science and Technology</h3>Harbin Institute of Technology</div></div>
@@ -235,22 +218,7 @@ button{padding:6px 9px;font-size:13px}article h3{font-size:17px}
 </section>
 <footer>© 2026 Yehui Li<a href="#top">Back to top ↑</a></footer>
 </main></div>
-<script>const papers = [...document.querySelectorAll('#papers article')];
-const filters = document.querySelector('.tabs');
-function showPapers(filter) {
-  for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === filter);
-  papers.forEach((paper, index) => {
-    const number = index + 1;
-    const visible = {selected: [1,2,3,4,5,8].includes(number), all: true, journal: number !== 14, conference: number === 14, chinese: number > 14};
-    paper.hidden = !visible[filter];
-  });
-}
-filters.hidden = false;
-filters.addEventListener('click', event => {
-  if (event.target.dataset.filter) showPapers(event.target.dataset.filter);
-});
-showPapers('selected');
-const sections = [...document.querySelectorAll('main section')];
+<script>const sections = [...document.querySelectorAll('main section')];
 const navigation = [...document.querySelectorAll('nav a')];
 function updateNav() {
   const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3;
